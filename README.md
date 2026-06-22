@@ -9,7 +9,7 @@
 O **char-journey** é uma plataforma educacional desenvolvida para desmistificar como os computadores interpretam textos, acentos e emojis. Através de uma abordagem didática, cronológica e prática, o projeto reconecta os conceitos de baixo nível (hardware e bits) com as abstrações de alto nível que usamos diariamente na web e em sistemas de arquivos.
 
 Acesse o projeto publicado aqui:
-🔗 **[Visualizar a Aplicação Web Dinâmica](index.html)** *(Se estiver rodando no GitHub Pages: `https://thazsobral.github.io/char-journey/`)*
+🔗 **[Visualizar a Aplicação Web Dinâmica](https://thazsobral.github.io/char-journey)**
 
 ---
 
